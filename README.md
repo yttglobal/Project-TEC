@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👁️‍🗨️ Three Eyed Coders
+# 👁️‍🗨️ Project-TEC
 
 ### 🚀 **Modern Learning Platform for Next-Gen Technologies**
 
@@ -20,7 +20,7 @@
 
 ## 🌟 **About**
 
-**Three Eyed Coders** is a cutting-edge educational platform that revolutionizes how developers learn and contribute to emerging technologies. We've created an immersive ecosystem featuring interactive tutorials, community-driven projects, and hands-on coding experiences.
+**Project-TEC** is a cutting-edge educational platform that revolutionizes how developers learn and contribute to emerging technologies. We've created an immersive ecosystem featuring interactive tutorials, community-driven projects, and hands-on coding experiences.
 
 ### 🎯 **Our Mission**
 > *To democratize technology education and foster a global community of innovative developers who shape the future through collaborative learning and open-source contributions.*
@@ -98,7 +98,7 @@
 </div>
 
 ```
-🌟 three-eyed-coders/
+🌟 Project-TEC/
 ├── 🎨 frontend/          # React 18 + Material-UI 5 interface
 ├── ⚡ backend/           # Node.js/Express API server
 ├── 🚀 projects/          # Community ML/AI projects
@@ -132,8 +132,8 @@
 
 ```bash
 # 📥 Clone the repository
-git clone https://github.com/yttglobal/Three-Eyed-Coders.git
-cd Three-Eyed-Coders
+git clone https://github.com/yttglobal/Project-TEC.git
+cd Project-TEC
 
 # 📦 Install all dependencies
 npm run install:all
@@ -189,7 +189,7 @@ npm run start:backend
 - Have suggestions?
 - Need help?
 
-[**Open an Issue**](https://github.com/yttglobal/Three-Eyed-Coders/issues)
+[**Open an Issue**](https://github.com/yttglobal/Project-TEC/issues)
 
 </td>
 <td width="33%">
@@ -199,7 +199,7 @@ npm run start:backend
 - Add features
 - Improve docs
 
-[**Create Pull Request**](https://github.com/yttglobal/Three-Eyed-Coders/pulls)
+[**Create Pull Request**](https://github.com/yttglobal/Project-TEC/pulls)
 
 </td>
 <td width="33%">
@@ -248,8 +248,8 @@ All rights reserved.
 <div align="center">
 ---
 
-### 🌟 **Made with ❤️ by the Three Eyed Coders Community**
+### 🌟 **Made with ❤️ by the Project-TEC Community**
 
 *Building the future of technology education, one line of code at a time*
 
-</div>
+</div># Project-TEC
