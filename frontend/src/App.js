@@ -355,7 +355,7 @@ function App() {
   const drawer = (
     <Box onClick={handleDrawerToggle} sx={{ textAlign: 'center' }}>
       <Typography variant="h6" sx={{ my: 2, fontWeight: 700 }}>
-        Three Eyed Coders
+        Project-TEC
       </Typography>
       <Divider />
       <List>
@@ -394,7 +394,7 @@ function App() {
                     <MenuIcon />
                   </IconButton>
                   <Typography variant="h5" component="div" sx={{ fontWeight: 700 }}>
-                    Three Eyed Coders
+                    Project-TEC
                   </Typography>
                 </Box>
                 <Box sx={{ display: { xs: 'none', md: 'flex' }, gap: 1, alignItems: 'center' }}>
@@ -489,10 +489,10 @@ function App() {
             <Container maxWidth="lg">
               <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, justifyContent: 'space-between', alignItems: 'center', gap: 2 }}>
                 <Typography variant="body2">
-                  © {new Date().getFullYear()} Three Eyed Coders Community.
+                  © {new Date().getFullYear()} Project-TEC Community.
                 </Typography>
                 <Box sx={{ display: 'flex', gap: 2 }}>
-                  <Link href="https://github.com/three-eyed-coders" color="inherit" underline="hover">
+                  <Link href="https://github.com/project-tec" color="inherit" underline="hover">
                     GitHub
                   </Link>
                   <Link href="#" color="inherit" underline="hover">
@@ -610,7 +610,7 @@ function Home({ setAiAssistantOpen, setLoading }) {
           }}
           className="pulse"
         >
-          Welcome to Three Eyed Coders
+          Welcome to Project-TEC
         </Typography>
         <Typography 
           variant="h5" 
@@ -792,7 +792,7 @@ function Home({ setAiAssistantOpen, setLoading }) {
           letterSpacing: '-0.01em',
         }}
       >
-        ✨ Why Choose Three Eyed Coders?
+        ✨ Why Choose Project-TEC?
       </Typography>
       
       <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', md: '1fr 1fr 1fr' }, gap: 4, mb: 8 }}>
@@ -1178,7 +1178,7 @@ function Home({ setAiAssistantOpen, setLoading }) {
             opacity: 0.9,
           }}
         >
-          Join thousands of innovative developers who are already building the future, learning cutting-edge technologies, and growing their careers with Three Eyed Coders.
+          Join thousands of innovative developers who are already building the future, learning cutting-edge technologies, and growing their careers with Project-TEC.
         </Typography>
         <Box sx={{ display: 'flex', justifyContent: 'center', gap: 3, flexWrap: 'wrap' }}>
           <Button 
@@ -1757,7 +1757,7 @@ function Login({ setLoading }) {
         setLoading(false);
         // Simulate login failure for demo
         if (formData.email === 'demo@example.com' && formData.password === 'password') {
-          alert('Login successful! Welcome to Three Eyed Coders');
+          alert('Login successful! Welcome to Project-TEC');
           window.location.hash = '#/';
         } else {
           setShowError(true);
@@ -1811,7 +1811,7 @@ function Login({ setLoading }) {
               Welcome Back
             </Typography>
             <Typography variant="body1" sx={{ opacity: 0.9 }}>
-              Sign in to your Three Eyed Coders account
+              Sign in to your Project-TEC account
             </Typography>
           </Box>
 

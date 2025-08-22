@@ -1,6 +1,6 @@
 # Backend
 
-The API server for Three Eyed Coders.
+The API server for Project-TEC.
 
 ## Technologies
 

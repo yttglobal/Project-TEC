@@ -1,6 +1,6 @@
-# Getting Started with Three Eyed Coders
+# Getting Started with Project-TEC
 
-This guide will help you get started with Three Eyed Coders, whether you're looking to learn, contribute, or both.
+This guide will help you get started with Project-TEC, whether you're looking to learn, contribute, or both.
 
 ## Prerequisites
 
@@ -17,8 +17,8 @@ For backend development, you'll also need:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/three-eyed-coders/three-eyed-coders.git
-   cd three-eyed-coders
+   git clone https://github.com/yttglobal/Project-TEC.git
+   cd Project-TEC
    ```
 
 2. Set up the backend:

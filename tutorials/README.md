@@ -1,4 +1,4 @@
-# Three Eyed Coders Tutorials
+# Project-TEC Tutorials
 
 This directory contains interactive tutorials for learning new technologies. Tutorials are organized by topic and difficulty level.
 

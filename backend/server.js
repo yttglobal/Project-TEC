@@ -23,9 +23,9 @@ app.use(express.json());
 // Routes
 app.get('/', (req, res) => {
   res.json({ 
-    message: 'Three Eyed Coders API', 
+    message: 'Project-TEC API', 
     version: '1.0.0',
-    description: 'Backend API for the open-source Three Eyed Coders platform'
+    description: 'Backend API for the open-source Project-TEC platform'
   });
 });
 

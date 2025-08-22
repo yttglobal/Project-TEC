@@ -559,4 +559,4 @@ Remember: Machine learning is a journey, not a destination. Start with the basic
 
 ---
 
-*This tutorial is part of the Three Eyed Coders educational platform. For more tutorials and resources, visit our learning center.*
+*This tutorial is part of the Project-TEC educational platform. For more tutorials and resources, visit our learning center.*

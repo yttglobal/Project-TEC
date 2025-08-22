@@ -28,7 +28,7 @@ List any prerequisites for this tutorial:
 
 ```python
 # Example code
-print("Hello, Three Eyed Coders World!")
+print("Hello, Project-TEC World!")
 ```
 
 ### Exercises

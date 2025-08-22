@@ -1,6 +1,6 @@
-# Three Eyed Coders Documentation
+# Project-TEC Documentation
 
-Welcome to the documentation for Three Eyed Coders!
+Welcome to the documentation for Project-TEC!
 
 ## Table of Contents
 
@@ -14,11 +14,11 @@ Welcome to the documentation for Three Eyed Coders!
 
 ## Project Overview
 
-Three Eyed Coders is an open-source platform designed to make technology education accessible to everyone. The platform combines structured learning paths with community-contributed projects to create a comprehensive learning experience.
+Project-TEC is an open-source platform designed to make technology education accessible to everyone. The platform combines structured learning paths with community-contributed projects to create a comprehensive learning experience.
 
 ## Getting Started
 
-To get started with Three Eyed Coders:
+To get started with Project-TEC:
 
 1. Clone the repository
 2. Install dependencies for the components you want to work with
@@ -28,7 +28,7 @@ To get started with Three Eyed Coders:
 ## Project Structure
 
 ```
-three-eyed-coders/
+Project-TEC/
 ├── frontend/          # React-based web interface
 ├── backend/           # Node.js/Express API server
 ├── projects/          # Community-contributed AI/ML projects

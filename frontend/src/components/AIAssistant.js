@@ -189,7 +189,7 @@ const AIAssistant = ({ isOpen, onClose, currentCode, projectContext }) => {
   const generateDocumentation = () => {
     setIsLoading(true);
     setTimeout(() => {
-      setDocumentation(`# Three Eyed Coders - AI Assistant
+      setDocumentation(`# Project-TEC - AI Assistant
 
 ## Overview
 The AI Assistant provides intelligent code suggestions, automated code reviews, and documentation generation to enhance developer productivity.

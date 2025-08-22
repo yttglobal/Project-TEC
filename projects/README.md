@@ -1,6 +1,6 @@
 # Community Projects
 
-This directory contains projects contributed by the Three Eyed Coders community. Each project is in its own subdirectory with its own README and source code.
+This directory contains projects contributed by the Project-TEC community. Each project is in its own subdirectory with its own README and source code.
 
 ## How to Contribute
 

@@ -1,6 +1,6 @@
 # Frontend
 
-The web interface for Three Eyed Coders.
+The web interface for Project-TEC.
 
 ## Technologies
 
